@@ -47,7 +47,7 @@ export default function Home() {
             <FeatureCard
               title={
                 <span className="inline-flex flex-wrap items-center gap-2">
-                  Mercado Libre
+                  Seller Notification Platform
                   <span className="rounded-full border border-green-200 bg-green-100 px-2 py-0.5 text-xs font-medium text-green-800">
                     Present
                   </span>
